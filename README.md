@@ -5,7 +5,7 @@
 ### Stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,threejs,d3,vue,django,electron,solidity,githubactions,git&perline=14&theme=dark" /><img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,threejs,d3,vue,django,electron,solidity,githubactions,git&perline=14&theme=light" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, three.js, D3, Vue, Django, Electron, Solidity, GitHub Actions, Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Creact%2Cnextjs%2Cnodejs%2Cthreejs%2Cd3%2Cvue%2Cdjango%2Celectron%2Csolidity%2Cgithubactions%2Cgit&perline=14&theme=dark" /><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Creact%2Cnextjs%2Cnodejs%2Cthreejs%2Cd3%2Cvue%2Cdjango%2Celectron%2Csolidity%2Cgithubactions%2Cgit&perline=14&theme=light" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, three.js, D3, Vue, Django, Electron, Solidity, GitHub Actions, Git" /></picture>
 </p>
 
 ### Contribuições
